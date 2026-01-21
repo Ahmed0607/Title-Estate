@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Title Estate | Redefining luxury real estate</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-gold': '#c5a774',
+              'brand-dark': '#121212',
+            },
+            fontFamily: {
+              'serif': ['"Playfair Display"', 'serif'],
+              'sans': ['Inter', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="main-header" class="bg-transparent fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home">
+                <img src="assets/png/logo.png" alt="Title Estate Logo" class="h-20 w-auto">
+            </a>
+
+            <span class="font-serif n text-brand-gold italic hidden md:block" style="font-size: 25px;">Redefining luxury real estate.</span>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-brand-gold transition-colors duration-300 tracking-wider">Home</a>
+                <a href="#about" class="text-gray-300 hover:text-brand-gold transition-colors duration-300 tracking-wider">About Us</a>
+                <a href="projects.html" class="text-gray-300 hover:text-brand-gold transition-colors duration-300 tracking-wider">Our Projects</a>
+                <a href="agents.html" class="text-gray-300 hover:text-brand-gold transition-colors duration-300 tracking-wider">Our Team</a>
+                <a href="contact.html" class="text-gray-300 hover:text-brand-gold transition-colors duration-300 tracking-wider">Contact Us</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu-panel">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative h-screen flex items-center justify-center text-white">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('assets/png/Hero.jpeg')"></div>
+            <div class="absolute inset-0 bg-black opacity-60"></div>
+            <div class="relative z-10 text-center px-4">
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif italic mb-4 text-brand-gold animate-fade-in-down font-playfair" style="margin-bottom: 150px;margin-top: 50px;">
+                    Redefining luxury real estate
+                </h1>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8 text-gray-300 animate-fade-in-up">
+                    Discover a premium collection of the world's most luxurious properties. Your new chapter begins with <span class="font-serif animate-fade-in-down text-brand-gold italic">Title Estate</span>.
+                </p>
+                <a href="projects.html" class="bg-brand-gold text-brand-dark font-bold py-3 px-8 rounded-sm hover:bg-opacity-80 transition-all duration-300 transform hover:scale-105 inline-block">
+                    VIEW OUR PROJECTS
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 lg:py-32 bg-brand-dark">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <div class="lg:w-1/2 reveal">
+                        <img src="assets/png/About.jpeg" alt="Modern interior design" class="rounded-lg shadow-2xl object-cover w-full h-full">
+                    </div>
+                    <div class="lg:w-1/2 text-center lg:text-left reveal">
+                        <h2 class="text-4xl lg:text-5xl font-serif text-brand-gold mb-6">About Title Estate</h2>
+                        <p class="text-gray-400 mb-4 leading-relaxed">
+                            Title Estate is not just a brokerage; we are curators of fine living. Founded on the principles of integrity, discretion, and unparalleled service, we specialize in connecting discerning clients with extraordinary properties. Our expertise lies in the luxury market, where we offer a bespoke experience tailored to the unique aspirations of each individual.
+                        </p>
+                        <p class="text-gray-400 leading-relaxed">
+                            Our seasoned professionals leverage deep market knowledge and a global network to ensure a seamless and successful transaction, whether you are buying your dream home or selling a prized asset. At Title Estate, we understand that a home is more than an address—it's the foundation of your legacy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-20 lg:py-32 bg-[#161616]">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12 reveal">
+                    <h2 class="text-4xl lg:text-5xl font-serif text-brand-gold">Words of Acclaim</h2>
+                    <p class="text-gray-400 mt-4 max-w-2xl mx-auto" style="font-size: 22px;">Discover why our discerning clients trust <span class="font-serif animate-fade-in-down text-brand-gold italic">Title Estate</span>.</p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card bg-[#1a1a1a] p-8 rounded-lg border border-gray-800 reveal">
+                        <div class="relative z-10">
+                            <div class="flex items-center mb-4 text-brand-gold">
+                                <!-- 5 Stars -->
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            </div>
+                            <p class="text-gray-400 mb-6 leading-relaxed tajawal-regular" style="font-size: 22px;">"مستوى الخدمة والسرية لا يعلى عليه. لقد وجدوا لنا شقة أحلامنا الفاخرة في قلب دبي. تجربة راقية من البداية للنهاية. أوصي بهم بشدة."</p>
+                            <div class="font-bold text-gray-200">
+                                <p class="tajawal-bold">السيدة مريم الكعبي</p>
+                                <p class="text-sm font-normal text-brand-gold">Purchase of Penthouse Villa, Emirates hills</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card bg-[#1a1a1a] p-8 rounded-lg border border-gray-800 reveal" style="transition-delay: 200ms;">
+                         <div class="relative z-10">
+                            <div class="flex items-center mb-4 text-brand-gold">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            </div>
+                            <p class="text-gray-400 mb-6 leading-relaxed tajawal-regular" style="font-size: 22px;">"As international buyers, we needed a team we could trust implicitly. <span class="font-serif animate-fade-in-down text-brand-gold italic">Title Estate</span> provided unparalleled guidance, navigating the complexities of the Aspen market with ease. Their expertise was invaluable."</p>
+                            <div class="font-bold text-gray-200">
+                                <p>Mr. Chen</p>
+                                <p class="text-sm font-normal text-brand-gold">Purchase of Premium Apartment, Buisness Bay</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card bg-[#1a1a1a] p-8 rounded-lg border border-gray-800 reveal" style="transition-delay: 400ms;">
+                         <div class="relative z-10">
+                            <div class="flex items-center mb-4 text-brand-gold">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            </div>
+                            <p class="text-gray-400 mb-6 leading-relaxed tajawal-regular" style="font-size: 22px;">"كان تجربة استثنائية <span class="font-serif animate-fade-in-down text-brand-gold italic">Title Estate</span> التعامل مع لقد قدموا لنا إرشادًا لا مثيل له، وساعدونا في اختيار العقار الاستثماري الأفضل في جميرا. خبرتهم في السوق المحلي كانت حاسمة في اتخاذ قرارنا.</p>
+                            <div class="font-bold text-gray-200">
+                                <p class="tajawal-bold">السيد خليفة الحمادي</p>
+                                <p class="text-sm font-normal text-brand-gold">Purchase of Jumeirah Apartment, Palm Jumeirah</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12">
+                
+                <div class="lg:col-span-4">
+                    <a href="index.html#home">
+                        <img src="assets/png/logo.png" alt="Title Estate Logo" class="h-20 w-auto">
+                    </a>
+                    <p class="text-gray-400 mt-4 max-w-xs leading-relaxed">
+                        Redefining luxury real estate with premium residential developments
+                    </p>
+                    <div class="flex space-x-4 mt-6">
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-brand-gold transition-colors duration-300">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd"></path></svg>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-brand-gold transition-colors duration-300">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.012-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.06-1.004.048-1.625.211-2.126.41-1.198.473-2.005 1.28-2.478 2.478-.199.501-.362 1.122-.41 2.126-.049 1.023-.06 1.351-.06 3.807v.468c0 2.456.011 2.784.06 3.807.048 1.004.211 1.625.41 2.126.473 1.198 1.28 2.005 2.478 2.478.501.199 1.122.362 2.126.41 1.023.049 1.351.06 3.807.06h.468c2.456 0 2.784-.011 3.807-.06 1.004-.048 1.625-.211 2.126-.41 1.198-.473 2.005-1.28 2.478-2.478.199-.501-.362-1.122-.41-2.126.049-1.023.06-1.351-.06-3.807v-.468c0-2.456-.011-2.784-.06-3.807-.048-1.004-.211-1.625-.41-2.126-.473-1.198-1.28-2.005-2.478-2.478-.501-.199-1.122-.362-2.126-.41-1.023-.049-1.351-.06-3.807-.06zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd"></path></svg>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-brand-gold transition-colors duration-300">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.338 16.338H13.67V12.16c0-.995-.017-2.277-1.387-2.277-1.39 0-1.601 1.086-1.601 2.206v4.248H8.014v-8.59h2.559v1.174h.037c.356-.675 1.227-1.387 2.526-1.387 2.703 0 3.203 1.778 3.203 4.092v4.71zM4.98 7.934a1.426 1.426 0 100-2.852 1.426 1.426 0 000 2.852zm1.342 8.404H3.638v-8.59h2.684v8.59zM17.638 2H6.362A4.368 4.368 0 002 6.368v11.264A4.368 4.368 0 006.362 22h11.276A4.368 4.368 0 0022 17.632V6.368A4.368 4.368 0 0017.638 2z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2">
+                    <h4 class="text-lg font-semibold text-gray-200 mb-4 tracking-wider">Explore</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html#home" class="text-gray-400 hover:text-brand-gold transition-colors">Home</a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-brand-gold transition-colors">Our Projects</a></li>
+                         <li><a href="agents.html" class="text-gray-400 hover:text-brand-gold transition-colors">Our Team</a></li>
+                        <li><a href="index.html#about" class="text-gray-400 hover:text-brand-gold transition-colors">Our Story</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-brand-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3">
+                    <h4 class="text-lg font-semibold text-gray-200 mb-4 tracking-wider">Get in Touch</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-gold mr-3 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
+                            <a href="tel:+1234567890" class="text-gray-400 hover:text-brand-gold">+971 58 537 0101</a>
+                        </li>
+                        <li class="flex items-start">
+                             <svg class="w-5 h-5 text-brand-gold mr-3 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg>
+                            <a href="mailto:info@titlelead.ae" class="text-gray-400 hover:text-brand-gold">info@titlelead.ae</a>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-brand-gold mr-3 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                            <span class="text-gray-400">204 Building 6 Gold and Diamond Park SZR Al Quze, Dubai, UAE</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="lg:col-span-3">
+                    <h4 class="text-lg font-semibold text-gray-200 mb-4 tracking-wider">Stay in the Loop</h4>
+                    <p class="text-gray-400 mb-4">Join our private newsletter for updates on launches and curated lifestyle stories.</p>
+                    <form>
+                        <div class="flex">
+                            <input type="email" placeholder="Your email" class="w-full bg-[#1a1a1a] border-gray-700 border-r-0 rounded-l-sm py-2 px-4 text-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-gold" required>
+                            <button type="submit" class="bg-brand-gold text-brand-dark font-bold py-2 px-4 rounded-r-sm hover:bg-opacity-80 transition-all">Subscribe</button>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-2">By subscribing, you agree to our <a href="#" class="underline hover:text-brand-gold">Privacy Policy</a>.</p>
+                    </form>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p class="order-2 md:order-1 mt-4 md:mt-0">&copy; 2025 Title Estate. All rights reserved.</p>
+                <div class="order-1 md:order-2 flex space-x-6">
+                    <a href="#" class="hover:text-brand-gold">Privacy Policy</a>
+                    <a href="mailto:info@titlelead.ae" class="hover:text-brand-gold">info@titlelead.ae</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Panel -->
+    <div id="mobile-menu-backdrop" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[900] md:hidden"></div>
+    <nav id="mobile-menu-panel" class="fixed top-0 right-0 h-full w-4/5 max-w-sm bg-[#1a1a1a] shadow-2xl z-[901] p-8 text-center flex flex-col md:hidden">
+        <a href="index.html#home">
+            <img src="assets/png/logo.png" alt="Title Estate Logo" class="h-20 w-auto" style="margin: auto auto 40px 65px;">
+        </a>
+        <ul class="flex flex-col items-center space-y-8">
+            <li><a href="#home" class="text-brand-gold transition-colors duration-300 text-2xl tracking-wider">Home</a></li>
+            <li><a href="#about" class="text-gray-300 hover:text-brand-gold transition-colors duration-300 text-2xl tracking-wider">About Us</a></li>
+            <li><a href="projects.html" class="text-gray-300 hover:text-brand-gold transition-colors duration-300 text-2xl tracking-wider">Our Projects</a></li>
+            <li><a href="agents.html" class="text-gray-300 hover:text-brand-gold transition-colors duration-300 text-2xl tracking-wider">Our Team</a></li>
+            <li><a href="contact.html" class="text-gray-300 hover:text-brand-gold transition-colors duration-300 text-2xl tracking-wider">Contact Us</a></li>
+        </ul>
+    </nav>
+
+   <!-- Whatsapp Button-->
+   <a href="https://wa.me/+971585370101?text=Hello%2C%20I'm%20interested%20in%20your%20real%20estate%20services!" 
+   target="_blank" 
+   rel="noopener noreferrer"
+   class="whatsapp-button">
+    <svg class="whatsapp-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3.50002 12C3.50002 7.30558 7.3056 3.5 12 3.5C16.6944 3.5 20.5 7.30558 20.5 12C20.5 16.6944 16.6944 20.5 12 20.5C10.3278 20.5 8.77127 20.0182 7.45798 19.1861C7.21357 19.0313 6.91408 18.9899 6.63684 19.0726L3.75769 19.9319L4.84173 17.3953C4.96986 17.0955 4.94379 16.7521 4.77187 16.4751C3.9657 15.176 3.50002 13.6439 3.50002 12ZM12 1.5C6.20103 1.5 1.50002 6.20101 1.50002 12C1.50002 13.8381 1.97316 15.5683 2.80465 17.0727L1.08047 21.107C0.928048 21.4637 0.99561 21.8763 1.25382 22.1657C1.51203 22.4552 1.91432 22.5692 2.28599 22.4582L6.78541 21.1155C8.32245 21.9965 10.1037 22.5 12 22.5C17.799 22.5 22.5 17.799 22.5 12C22.5 6.20101 17.799 1.5 12 1.5ZM14.2925 14.1824L12.9783 15.1081C12.3628 14.7575 11.6823 14.2681 10.9997 13.5855C10.2901 12.8759 9.76402 12.1433 9.37612 11.4713L10.2113 10.7624C10.5697 10.4582 10.6678 9.94533 10.447 9.53028L9.38284 7.53028C9.23954 7.26097 8.98116 7.0718 8.68115 7.01654C8.38113 6.96129 8.07231 7.046 7.84247 7.24659L7.52696 7.52195C6.76823 8.18414 6.3195 9.2723 6.69141 10.3741C7.07698 11.5163 7.89983 13.314 9.58552 14.9997C11.3991 16.8133 13.2413 17.5275 14.3186 17.8049C15.1866 18.0283 16.008 17.7288 16.5868 17.2572L17.1783 16.7752C17.4313 16.5691 17.5678 16.2524 17.544 15.9269C17.5201 15.6014 17.3389 15.308 17.0585 15.1409L15.3802 14.1409C15.0412 13.939 14.6152 13.9552 14.2925 14.1824Z"></path>
+    </svg>
+</a>
+
+    <script src="assets/js/main.js"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
